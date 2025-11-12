@@ -1,4 +1,4 @@
-# 📚 Git Cheatsheet: Perintah Penting (Simpel & Mudah)
+# 📚 Git Cheatsheet
 
 > Dokumentasi ringkas perintah Git yang sering dipakai. Cocok untuk pemula atau referensi cepat.
 
